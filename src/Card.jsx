@@ -6,7 +6,7 @@ function Card({ title, description, image, alt }) {
                 <p>{description}</p>
             </div>
             <figure>
-                <img
+                <img className="w-full h-full object-cover"
                     src={image}
                     alt={alt} />
             </figure>
